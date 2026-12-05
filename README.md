@@ -6,6 +6,23 @@ Fight your way through a jungle at sunset, grab weapon pods, jump the river, and
 
 > Jungle Siege is an original fan-made game inspired by classic 8-bit console shooters. It is not affiliated with, or endorsed by, any game publisher.
 
+![Jungle Siege title screen](screenshots/title-screen.png)
+
+---
+
+## Screenshots
+
+| | |
+|:---:|:---:|
+| ![Running through the jungle with the spread gun](screenshots/jungle-spread-gun.png) | ![Firing the laser at a rifleman and a turret](screenshots/laser-attack.png) |
+| **Jungle run:** the spread gun fans out five shots at once | **Laser:** a piercing beam against riflemen and turrets |
+| ![Boss fight at the fortress gate](screenshots/boss-gate.png) | ![Mission complete screen](screenshots/mission-complete.png) |
+| **Boss fight:** take out both cannons and the red core | **Mission done:** the gate is destroyed and your score is saved |
+
+The full game page in a browser, with the controls below the screen:
+
+![The full Jungle Siege page with game screen and controls](screenshots/full-page.png)
+
 ---
 
 ## Install and play on your machine
@@ -136,6 +153,7 @@ You start with 4 lives. Your high score is saved in your browser.
 Jungle-Siege/
 ├── index.html   # The complete game: HTML, CSS, and JavaScript in one file
 ├── README.md    # This guide
+├── screenshots/ # Images used in this README
 └── LICENSE      # MIT License
 ```
 
